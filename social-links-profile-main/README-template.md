@@ -39,7 +39,8 @@ CSS3
 Flexbox
 
 ### Screenshot
-![Screenshot](..assets/images/Screenshot .png)
+<img width="718" height="866" alt="Screenshot " src="https://github.com/user-attachments/assets/d016e8df-4cce-4bbf-924b-de74d6b0c509" />
+
 
 
 ### Links
