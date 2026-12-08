@@ -39,7 +39,7 @@ CSS3
 Flexbox
 
 ### Screenshot
-![Screenshot](.assets/images/Screenshot.png)
+![Screenshot](.assets/images/Screenshot .png)
 
 
 ### Links
